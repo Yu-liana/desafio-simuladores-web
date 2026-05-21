@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafío Técnico: Simuladores Interactivos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Desafío Técnico: Simuladores Web</h1>
+        
+        <section class="card">
+            <h2>Ejercicio 1: Simulador de Transferencia de Calor</h2>
+            <p>Ley de Enfriamiento de Newton</p>
+            <form id="form-calor" onsubmit="event.preventDefault(); calcularCalor();">
+                <div class="form-group">
+                    <label for="t0">Temperatura Inicial (T₀) en °F:</label>
+                    <input type="number" id="t0" value="120" required step="any">
+                </div>
+                <div class="form-group">
+                    <label for="ts">Temperatura del Entorno (T_s) en °F:</label>
+                    <input type="number" id="ts" value="38" required step="any">
+                </div>
+                <div class="form-group">
+                    <label for="k">Constante de enfriamiento (k):</label>
+                    <input type="number" id="k" value="0.45" required step="any">
+                </div>
+                <div class="form-group">
+                    <label for="tiempo">Tiempo (t) en horas:</label>
+                    <input type="number" id="tiempo" value="3" required step="any">
+                </div>
+                <button type="submit">Calcular Temperatura</button>
+            </form>
+            <div class="result-box" id="resultado-calor">
+                El resultado aparecerá aquí.
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Ejercicio 2: Calculador de Combinaciones</h2>
+            <p>Sorteo Powerball (Grupo 1 y Grupo 2)</p>
+            <form id="form-combinaciones" onsubmit="event.preventDefault(); calcularCombinaciones();">
+                
+                <h3>Grupo 1</h3>
+                <div class="form-group-inline">
+                    <div class="field">
+                        <label for="n1">n1 (Total elementos):</label>
+                        <input type="number" id="n1" value="59" min="0" required>
+                    </div>
+                    <div class="field">
+                        <label for="r1">r1 (Seleccionados):</label>
+                        <input type="number" id="r1" value="5" min="0" required>
+                    </div>
+                </div>
+
+                <h3>Grupo 2</h3>
+                <div class="form-group-inline">
+                    <div class="field">
+                        <label for="n2">n2 (Total elementos):</label>
+                        <input type="number" id="n2" value="35" min="0" required>
+                    </div>
+                    <div class="field">
+                        <label for="r2">r2 (Seleccionados):</label>
+                        <input type="number" id="r2" value="1" min="0" required>
+                    </div>
+                </div>
+
+                <button type="submit">Calcular Combinaciones Totales</button>
+            </form>
+            <div class="result-box" id="resultado-combinaciones">
+                El resultado aparecerá aquí.
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
